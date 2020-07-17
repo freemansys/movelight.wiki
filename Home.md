@@ -1,4 +1,4 @@
-Welcome to the choplight wiki!
+Welcome to the movelight wiki!
 
 ### OVERVIEW
 This is an open source project developed for devices running Android OS.<br>
